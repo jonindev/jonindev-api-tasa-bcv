@@ -340,4 +340,8 @@ La API limita las peticiones por IP. Por defecto: **100 peticiones cada 15 minut
 
 ## Licencia
 
-MIT
+Este proyecto está licenciado bajo los términos de la **GNU Affero General Public License v3.0 (AGPL-3.0)**.
+
+Puedes usar, estudiar, modificar y distribuir el código libremente. Cualquier trabajo derivado — incluyendo servicios que usen este código en un servidor — debe publicar su código fuente bajo esta misma licencia. Consulta el archivo [LICENSE](./LICENSE) para los términos completos.
+
+[![License: AGPL v3](https://img.shields.io/badge/License-AGPL_v3-blue.svg)](https://www.gnu.org/licenses/agpl-3.0)
